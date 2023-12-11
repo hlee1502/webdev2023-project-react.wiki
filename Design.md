@@ -1,3 +1,3 @@
 Welcome to the webdev2023-project-react wiki!
 
-![Web Dev 2023 Project UML](https://github.com/hlee1502/webdev2023-project-react/assets/122416868/dc81adc6-0666-4618-8bce-79de7dfa4da4)
+![Web Dev 2023 Project UML (1)](https://github.com/hlee1502/webdev2023-project-react/assets/122416868/1e26b2e3-cf32-46e4-b376-c1b277a6a956)
